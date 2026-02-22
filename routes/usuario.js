@@ -1,7 +1,7 @@
 import express from 'express';
 const router = express.Router();
 import userControllers from '../controllers/userControllers.js';
-import verificarToken from '../middleware/token.js';
+import verificarToken from '../middlewares/token.js';
 
 router.post('/cadastrar', userControllers.criarUser);
 router.post('/login', userControllers.login);
